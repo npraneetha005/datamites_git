@@ -1,1 +1,2 @@
 this is file 2 txt
+this is branch commit of file 2 txt
